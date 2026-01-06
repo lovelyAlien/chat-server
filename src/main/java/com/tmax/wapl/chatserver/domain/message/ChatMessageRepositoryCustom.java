@@ -1,5 +1,9 @@
 package com.tmax.wapl.chatserver.domain.message;
 
+import com.tmax.wapl.chatserver.dto.MessageWithSenderDto;
+
+import java.util.List;
+
 public interface ChatMessageRepositoryCustom {
-    // Methods like findMessagesWithSender() will be added in Step 2
+    List<MessageWithSenderDto> findMessagesWithSender(Long roomId, int limit);
 }
