@@ -2,7 +2,7 @@ spring:
   application:
     name: chat-service
   datasource:
-    url: jdbc:postgresql://localhost:5432/chatdb
+    url: jdbc:postgresql://localhost:5433/chatdb
     username: postgres
     password: password
     driver-class-name: org.postgresql.Driver
@@ -14,10 +14,11 @@ spring:
       hibernate:
         format_sql: true
         default_batch_fetch_size: 100
+        dialect: org.hibernate.dialect.PostgreSQLDialect
   data:
     redis:
       host: localhost
-      port: 6379
+      port: 6380
 
 server:
   port: 8080
